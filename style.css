@@ -1,0 +1,120 @@
+
+/* Website Body */
+
+body {
+font-family: Arial, sans-serif;
+    background-color: pink;
+    margin: 0;
+    padding: 0;
+
+}
+
+/* Navigation Bar */
+
+.navbar a { 
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+    font-size: 18px;
+}
+
+
+/* Main Heading */
+
+h1 {
+    text-align: center;
+}
+
+/* Manga Layout */
+
+.manga-list {
+    display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 20px;
+padding: 20px;
+
+}
+
+/* Manga Cards */
+
+.Manga {
+
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: 45%;
+}
+
+/* App design and nav bar */
+
+@media screen and (max-width: 600px) {
+
+    .navbar nav { 
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navbar a {
+        display:block;
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+
+    }
+
+    .manga-list {
+
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding: 10px;
+
+    }
+
+
+    .Manga { 
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+    
+    Manga img {
+        width: 80%;
+        max-width: 220px;
+        height: auto;
+
+    }
+
+.Manga button {
+    width: 100%;
+    padding: 12px;
+
+}
+
+
+}
+
+Form {
+
+    background-color: white;
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#PaymentForm input,
+#PaymentForm button {
+
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+   
+
+}
+
+
+
+

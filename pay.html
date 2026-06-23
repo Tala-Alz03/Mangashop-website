@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Payment Page</title>
+        <link rel="stylesheet" href="CSS/style.css">
+       
+    </head>
+
+<body>
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Countact Us</a>
+
+</nav>
+
+<h1>Payment Details</h1>
+
+
+<form id="PaymentForm" onsubmit="return false;">
+    <label>Card Number</label>
+    <input type="text" id="cardNumber" placeholder="Enter 16 digit card number">
+
+    <label>Expire Month:</label>
+    <input type="number" id="expMonth" placeholder="MM">
+
+    <label>Expire Year</label>
+    <input type="number" id="expYear" placeholder="YYYY">
+
+    <label>CVV</label>
+    <input type="text" id="cvv" placeholder="3 or 4 digit number">
+
+    <button type="button" id="continueBtn">Continue</button>
+
+</form>
+
+<p id="message"></p>
+<script src="js/script.js"></script>
+
+
+</body>
+
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
